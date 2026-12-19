@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#181520">
+  <title>İçerikLab AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <p class="menu-label">MENÜ</p>
+      <nav class="nav" aria-label="Ana menü">
+        <a class="nav-item active" href="#studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
+          <span>İçerik Stüdyosu</span>
+        </a>
+        <a class="nav-item" href="#library">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm2 4v10h10V7H7z"/></svg>
+          <span>İçerik Havuzu</span>
+        </a>
+        <a class="nav-item" href="#slogan-generator">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 4 6v4h6v-4c2-1 4-3 4-6a7 7 0 0 0-7-7zm-2 20h4v-2h-4v2z"/></svg>
+          <span>Slogan Üretici</span>
+        </a>
+        <a class="nav-item" href="#slogan-evaluator">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7zm7 0l1.2 2.8L23 6l-2.8 1.2L19 10l-1.2-2.8L15 6l2.8-1.2L19 2z"/></svg>
+          <span>Slogan Değerlendirici</span>
+        </a>
+        <a class="nav-item" href="#hashtag-assistant">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h2l-1 5h4l1-5h2l-1 5h4v2h-4l-1 5h4v2h-4l-1 5h-2l1-5h-4l-1 5H7l1-5H4v-2h4l1-5H5V7h5l1-5zm1 7-1 5h4l1-5h-4z"/></svg>
+          <span>Hashtag Asistanı</span>
+        </a>
+        <a class="nav-item" href="#calendar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v3h6V2h2v3h4v17H3V5h4V2zm12 8H5v10h14V10zM5 7v1h14V7H5z"/></svg>
+          <span>Takvim</span>
+        </a>
+        <a class="nav-item" href="#about">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm2 11h-4v-2h1v-4h-1v-2h3v6h1v2z"/></svg>
+          <span>Hakkımda</span>
+        </a>
+        <a class="nav-item" href="#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3V5zm2 2v1.6l7 4.8 7-4.8V7H5zm14 10V10.6l-7 4.8-7-4.8V17h14z"/></svg>
+          <span>İletişim</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="usage">
+          <div class="usage-label"><span>Aylık kullanım</span><b>7 / 10</b></div>
+          <div class="usage-track"><span></span></div>
+          <small>Ücretsiz plan</small>
+        </div>
+        <button class="upgrade" type="button">Pro'ya yükselt <span>↗</span></button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" type="button" aria-label="Menüyü aç">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <a class="brand topbar-brand" href="#" aria-label="İçerikLab AI ana sayfa">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span>İçerikLab <b>AI</b></span>
+        </a>
+        <div class="topbar-actions">
+          <button class="icon-button" type="button" aria-label="Bildirimler">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9zm-8 11h4"/></svg>
+          </button>
+          <div class="avatar">M</div>
+        </div>
+      </header>
+
+      <section class="hero" id="studio">
+        <div>
+          <p class="eyebrow">İÇERİKLAB AI DASHBOARD</p>
+          <h1>İyi günler, <span>marka ekibi 👋</span></h1>
+          <p class="hero-copy">Markanız için içerik fikirleri, paylaşım metinleri ve sloganlar üretmeye hazırız.</p>
+        </div>
+        <div class="sparkle" aria-hidden="true">✦</div>
+      </section>
+
+      <section class="dashboard-metrics" aria-label="İçerik özeti">
+        <article class="metric-card">
+          <div>
+            <p>Bekleyen içerikler</p>
+            <strong>24</strong>
+            <small><b>↑ 20%</b> geçen haftaya göre</small>
+          </div>
+          <span class="metric-icon">▦</span>
+        </article>
+        <article class="metric-card">
+          <div>
+            <p>Haftalık etkileşim</p>
+            <strong>8.7K</strong>
+            <small><b>↑ 12%</b> geçen haftaya göre</small>
+          </div>
+          <span class="metric-icon">↗</span>
+        </article>
+        <article class="metric-card">
+          <div>
+            <p>Üretilen içerik</p>
+            <strong>56</strong>
+            <small><b>↑ 18%</b> geçen haftaya göre</small>
+          </div>
+          <span class="metric-icon">▤</span>
+        </article>
+        <article class="metric-card">
+          <div>
+            <p>Kazanılan süre</p>
+            <strong>16.5s</strong>
+            <small><b>↑ 8%</b> geçen haftaya göre</small>
+          </div>
+          <span class="metric-icon">◷</span>
+        </article>
+      </section>
+
+      <section class="studio-grid">
+        <form class="panel generator-panel" id="generator-form">
+          <div class="panel-heading">
+            <div>
+              <p class="step">01</p>
+              <h2>İçerik oluşturucu</h2>
+            </div>
+            <span class="status-dot">Hazır</span>
+          </div>
+
+          <label class="field">
+            <span>Marka adı</span>
+            <input id="brand" type="text" placeholder="Örn. Çiçek & Co." maxlength="40" required>
+          </label>
+
+          <label class="field">
+            <span>Marka hakkında</span>
+            <textarea id="description" rows="3" placeholder="Ürün, hizmet veya markanızın hikayesini kısaca anlatın..." maxlength="220" required></textarea>
+            <small><b id="char-count">0</b>/220 karakter</small>
+          </label>
+
+          <div class="field">
+            <span>Hedef platform</span>
+            <div class="platform-options" role="radiogroup" aria-label="Hedef platform">
+              <label><input type="radio" name="platform" value="Instagram" checked><span>Instagram</span></label>
+              <label><input type="radio" name="platform" value="TikTok"><span>TikTok</span></label>
+              <label><input type="radio" name="platform" value="LinkedIn"><span>LinkedIn</span></label>
+              <label><input type="radio" name="platform" value="X"><span>X</span></label>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span>İçerik türü</span>
+              <select id="content-type">
+                <option value="Eğitici">Eğitici</option>
+                <option value="Tanıtım">Tanıtım</option>
+                <option value="İlham veren">İlham veren</option>
+                <option value="Kampanya">Kampanya</option>
+                <option value="Arkası">Markanın arkası</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Ton</span>
+              <select id="tone">
+                <option value="Samimi">Samimi</option>
+                <option value="Enerjik">Enerjik</option>
+                <option value="Profesyonel">Profesyonel</option>
+                <option value="Esprili">Esprili</option>
+                <option value="Lüks">Lüks</option>
+              </select>
+            </label>
+          </div>
+
+          <button class="generate-button" type="submit">
+            <span>Paylaşım metni oluştur</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <section class="panel result-panel" id="result-panel" aria-live="polite">
+          <div class="panel-heading">
+            <div>
+              <p class="step">02</p>
+              <h2>İçeriğiniz hazır</h2>
+            </div>
+            <button class="copy-all" type="button" id="copy-all" disabled>
+              <svg viewBox="0 0 24 24"><path d="M8 8h11v11H8zM5 16H4V5h11v1"/></svg>
+              Tümünü kopyala
+            </button>
+          </div>
+
+          <div class="empty-state" id="empty-state">
+            <div class="empty-icon">
+              <span>✦</span>
+            </div>
+            <h3>Fikriniz burada şekillenecek</h3>
+            <p>Markanızı tanımlayın ve <b>Paylaşım metni oluştur</b> düğmesine tıklayın.</p>
+          </div>
+
+          <div class="result-content" id="result-content" hidden>
+            <div class="result-meta">
+              <span id="result-platform">Instagram</span>
+              <span id="result-type">Eğitici</span>
+            </div>
+            <article class="idea-card">
+              <p class="card-label">ÖNERİLEN FİKİR</p>
+              <h3 id="idea-title"></h3>
+              <p id="idea-description"></p>
+            </article>
+            <article class="caption-card">
+              <div class="card-title-row">
+                <p class="card-label">PAYLAŞIM METNİ</p>
+                <button class="copy-button" type="button" data-copy="caption" aria-label="Metni kopyala">Kopyala</button>
+              </div>
+              <textarea id="caption-text" rows="8" aria-label="Paylaşım metni" placeholder="Paylaşım metniniz burada oluşacak"></textarea>
+              <div class="caption-footer">
+                <small><span id="caption-count">0</span> karakter</small>
+                <button class="edit-caption" type="button" id="edit-caption">Metni düzenle</button>
+              </div>
+            </article>
+            <article class="hashtags-card">
+              <div class="card-title-row">
+                <p class="card-label">HASHTAG ÖNERİLERİ</p>
+                <button class="copy-button" type="button" data-copy="hashtags" aria-label="Hashtagleri kopyala">Kopyala</button>
+              </div>
+              <div id="hashtags"></div>
+            </article>
+            <button class="regenerate" type="button" id="regenerate">
+              <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 5.3M20 4v7h-7"/></svg>
+              Yeni bir fikir üret
+            </button>
+            <button class="save-content" type="button" id="save-content">
+              İçeriği havuza kaydet
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <section class="slogan-section" id="slogan-generator">
+        <div class="slogan-heading">
+          <p class="eyebrow">SLOGAN ÜRETİCİ</p>
+          <h2>Markanızın akılda kalan sözü</h2>
+          <p>Marka adı, hizmetiniz ve istediğiniz tonu girin; kısa ve etkili slogan seçenekleri alın.</p>
+        </div>
+
+        <div class="slogan-grid">
+          <form class="panel slogan-form" id="slogan-form">
+            <label class="field">
+              <span>Marka adı</span>
+              <input id="slogan-brand" type="text" placeholder="Örn. Nova" maxlength="40" required>
+            </label>
+            <label class="field">
+              <span>Marka hakkında</span>
+              <textarea id="slogan-description" rows="3" placeholder="Markanızın sunduğu hizmet veya ürün..." maxlength="180" required></textarea>
+            </label>
+            <label class="field">
+              <span>Slogan tonu</span>
+              <select id="slogan-tone">
+                <option value="Enerjik">Enerjik</option>
+                <option value="Samimi">Samimi</option>
+                <option value="Profesyonel">Profesyonel</option>
+                <option value="Esprili">Esprili</option>
+                <option value="Lüks">Lüks</option>
+              </select>
+            </label>
+            <button class="generate-button" type="submit">
+              <span>Slogan üret</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+
+          <section class="panel slogan-results" aria-live="polite">
+            <div class="panel-heading">
+              <div>
+                <p class="step">SLOGAN ÖNERİLERİ</p>
+                <h2>Seçiminizi yapın</h2>
+              </div>
+            </div>
+            <div class="slogan-empty" id="slogan-empty">
+              <span>“ ”</span>
+              <p>Markanızı tanımlayın ve slogan üretin.</p>
+            </div>
+            <div class="slogan-list" id="slogan-list" hidden></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="evaluator-section" id="slogan-evaluator">
+        <div class="evaluator-heading">
+          <p class="eyebrow">SLOGAN DEĞERLENDİRİCİ</p>
+          <h2>Sloganınızı objektif kriterlerle analiz edin</h2>
+          <p>Hazırladığınız reklam sloganını girin; özgünlük, akılda kalıcılık, açıklık, duygu ve marka uyumu açısından puanlayalım.</p>
+        </div>
+
+        <div class="evaluator-grid">
+          <form class="panel evaluator-form" id="evaluator-form">
+            <label class="field">
+              <span>Marka adı</span>
+              <input id="evaluate-brand" type="text" maxlength="40" placeholder="Örn. Nova" required>
+            </label>
+            <label class="field">
+              <span>Reklam sloganu</span>
+              <textarea id="evaluate-slogan" rows="4" maxlength="120" placeholder="Değerlendirilecek slogan..." required></textarea>
+              <small><b id="evaluate-slogan-count">0</b>/120 karakter</small>
+            </label>
+            <label class="field">
+              <span>Hedef kitle</span>
+              <input id="evaluate-audience" type="text" maxlength="80" placeholder="Örn. Genç profesyoneller" required>
+            </label>
+            <label class="field">
+              <span>Marka tonu</span>
+              <select id="evaluate-tone">
+                <option value="Samimi">Samimi</option>
+                <option value="Enerjik">Enerjik</option>
+                <option value="Profesyonel">Profesyonel</option>
+                <option value="Esprili">Esprili</option>
+                <option value="Lüks">Lüks</option>
+              </select>
+            </label>
+            <button class="generate-button" type="submit">
+              <span>Sloganı değerlendir</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+
+          <section class="panel evaluation-results" aria-live="polite">
+            <div class="evaluation-empty" id="evaluation-empty">
+              <span>◎</span>
+              <h3>Analiz burada görünecek</h3>
+              <p>Sloganınızı ve marka bilgilerinizi girerek değerlendirmeyi başlatın.</p>
+            </div>
+            <div class="evaluation-content" id="evaluation-content" hidden>
+              <div class="score-summary">
+                <div class="score-ring" id="score-ring">
+                  <strong id="overall-score">0</strong>
+                  <span>/100</span>
+                </div>
+                <div>
+                  <p class="step">GENEL PUAN</p>
+                  <h3 id="score-label">Değerlendiriliyor</h3>
+                  <p id="score-summary-text"></p>
+                </div>
+              </div>
+
+              <div class="criteria-list" id="criteria-list"></div>
+
+              <article class="improvement-card">
+                <p class="card-label">GELİŞTİRME ÖNERİLERİ</p>
+                <ul id="improvement-list"></ul>
+              </article>
+
+              <article class="alternative-card">
+                <div class="card-title-row">
+                  <p class="card-label">ÖNERİLEN GELİŞTİRİLMİŞ SLOGAN</p>
+                  <button class="copy-button" type="button" id="copy-improved">Kopyala</button>
+                </div>
+                <p id="improved-slogan"></p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="hashtag-section" id="hashtag-assistant">
+        <div class="hashtag-heading">
+          <p class="eyebrow">HASHTAG ASİSTANI</p>
+          <h2>İçeriğinize uygun etiketler</h2>
+          <p>İçerik metninizi ve platformu seçin; ilgili, keşfedilebilir hashtag önerileri alın.</p>
+        </div>
+
+        <div class="hashtag-grid">
+          <form class="panel hashtag-form" id="hashtag-form">
+            <label class="field">
+              <span>İçerik metni</span>
+              <textarea id="hashtag-content" rows="5" placeholder="Paylaşım metninizi veya içeriğinizin konusunu buraya yapıştırın..." maxlength="500" required></textarea>
+              <small><b id="hashtag-char-count">0</b>/500 karakter</small>
+            </label>
+            <label class="field">
+              <span>Hedef platform</span>
+              <select id="hashtag-platform">
+                <option value="Instagram">Instagram</option>
+                <option value="TikTok">TikTok</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="X">X</option>
+              </select>
+            </label>
+            <button class="generate-button" type="submit">
+              <span>Etiketleri oluştur</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+
+          <section class="panel hashtag-results" aria-live="polite">
+            <div class="panel-heading">
+              <div>
+                <p class="step">ÖNERİLEN ETİKETLER</p>
+                <h2>İçeriğinize özel</h2>
+              </div>
+              <button class="copy-all" type="button" id="copy-hashtags" disabled>Tümünü kopyala</button>
+            </div>
+            <div class="hashtag-empty" id="hashtag-empty">
+              <span>#</span>
+              <p>İçerik metninizi ekleyin ve etiketleri oluşturun.</p>
+            </div>
+            <div class="hashtag-list" id="hashtag-list" hidden></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="library" id="library">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">İLHAM KÜTÜPHANESİ</p>
+            <h2>Popüler içerik formatları</h2>
+          </div>
+          <button type="button" id="show-all">Tümünü gör <span>→</span></button>
+        </div>
+        <div class="format-grid">
+          <button class="format-card" type="button" data-format="Eğitici">
+            <span class="format-number">01</span>
+            <span class="format-icon">↗</span>
+            <b>“Biliyor muydunuz?”</b>
+            <small>Bilgi veren içerikler</small>
+          </button>
+          <button class="format-card" type="button" data-format="Tanıtım">
+            <span class="format-number">02</span>
+            <span class="format-icon">◎</span>
+            <b>Ürün öne çıkarma</b>
+            <small>Özellikleri anlatın</small>
+          </button>
+          <button class="format-card" type="button" data-format="İlham veren">
+            <span class="format-number">03</span>
+            <span class="format-icon">✦</span>
+            <b>Günlük ilham</b>
+            <small>İz bırakın</small>
+          </button>
+          <button class="format-card" type="button" data-format="Arkası">
+            <span class="format-number">04</span>
+            <span class="format-icon">◌</span>
+            <b>Markanın arkası</b>
+            <small>İnsanları tanıştırın</small>
+          </button>
+        </div>
+        <div class="saved-library">
+          <div class="saved-library-heading">
+            <h3>Kayıtlı içerikler</h3>
+            <button type="button" id="clear-library">Tümünü temizle</button>
+          </div>
+          <div class="saved-list" id="saved-list">
+            <p class="list-empty">Henüz kaydedilmiş içerik yok.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="calendar-section" id="calendar">
+        <div class="calendar-heading">
+          <div>
+            <p class="eyebrow">İÇERİK TAKVİMİ</p>
+            <h2>Paylaşım planınızı oluşturun</h2>
+          </div>
+          <p>İçeriklerinizi tarih ve platforma göre planlayın.</p>
+        </div>
+        <div class="calendar-grid">
+          <form class="panel calendar-form" id="calendar-form">
+            <label class="field">
+              <span>İçerik başlığı</span>
+              <input id="schedule-title" type="text" placeholder="Örn. Yeni sezon tanıtımı" maxlength="80" required>
+            </label>
+            <label class="field">
+              <span>Paylaşım tarihi</span>
+              <input id="schedule-date" type="date" required>
+            </label>
+            <label class="field">
+              <span>Platform</span>
+              <select id="schedule-platform">
+                <option value="Instagram">Instagram</option>
+                <option value="TikTok">TikTok</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="X">X</option>
+              </select>
+            </label>
+            <button class="generate-button" type="submit">
+              <span>Takvime ekle</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+          <section class="panel schedule-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="step">PLANLANAN PAYLAŞIMLAR</p>
+                <h2>Yaklaşan içerikler</h2>
+              </div>
+            </div>
+            <div class="schedule-list" id="schedule-list">
+              <p class="list-empty">Takvimde henüz plan yok.</p>
+            </div>
+          </section>
+
+          <section class="about-section" id="about">
+            <div class="about-copy">
+              <p class="eyebrow">HAKKIMDA</p>
+              <h2>Markalar için daha hızlı, daha yaratıcı içerik</h2>
+              <p>İçerikLab AI; marka kimliğinize uygun paylaşım metinleri, sloganlar ve hashtagler üretmenizi sağlayan pratik bir sosyal medya içerik stüdyosudur.</p>
+              <p>Her araç, içerik üretme sürecini sadeleştirmek ve fikir üretirken zaman kazanmanızı sağlamak için tasarlanmıştır.</p>
+            </div>
+            <div class="about-stats">
+              <article>
+                <strong>3</strong>
+                <span>Akıllı içerik aracı</span>
+              </article>
+              <article>
+                <strong>4</strong>
+                <span>Sosyal medya platformu</span>
+              </article>
+              <article>
+                <strong>5</strong>
+                <span>Farklı içerik tonu</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="contact-section" id="contact">
+            <div class="contact-heading">
+              <p class="eyebrow">İLETİŞİM</p>
+              <h2>Bir fikriniz mi var?</h2>
+              <p>Öneri, iş birliği veya destek talepleriniz için bize yazın.</p>
+            </div>
+            <div class="contact-grid">
+              <div class="contact-info">
+                <article>
+                  <span>✉</span>
+                  <div>
+                    <b>E-posta</b>
+                    <a href="mailto:hello@iceriklab.ai">hello@iceriklab.ai</a>
+                  </div>
+                </article>
+                <article>
+                  <span>◷</span>
+                  <div>
+                    <b>Yanıt süresi</b>
+                    <p>Genellikle 1 iş günü içinde</p>
+                  </div>
+                </article>
+              </div>
+              <form class="panel contact-form" id="contact-form">
+                <label class="field">
+                  <span>Adınız</span>
+                  <input id="contact-name" type="text" maxlength="60" placeholder="Adınız soyadınız" required>
+                </label>
+                <label class="field">
+                  <span>E-posta adresiniz</span>
+                  <input id="contact-email" type="email" maxlength="100" placeholder="ornek@site.com" required>
+                </label>
+                <label class="field">
+                  <span>Mesajınız</span>
+                  <textarea id="contact-message" rows="4" maxlength="500" placeholder="Mesajınızı yazın..." required></textarea>
+                </label>
+                <button class="generate-button" type="submit">
+                  <span>Mesajı gönder</span>
+                  <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+              </form>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
